@@ -1,1 +1,1 @@
-# Dergi
+# dergi
